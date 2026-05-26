@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Aanya Sharma</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var k = "aanya-theme";
+      var s = localStorage.getItem(k);
+      var d = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", s || (d ? "dark" : "light"));
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Sticky bar: stays at the top while the user scrolls the page -->
+  <nav class="nav">
+    <!-- Brand / logo area on the left -->
+    <a href="index.html" class="nav__brand">Aanya Sharma</a>
+
+    <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+      <span class="nav__toggle-icon" aria-hidden="true">☰</span>
+    </button>
+
+    <!-- Main menu links on the right (dropdown panel on mobile) -->
+    <ul id="nav-menu" class="nav__links">
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="about.html" class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link active">Projects</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+    </ul>
+    <button type="button" class="nav__theme-toggle" aria-label="Switch to dark mode">
+      <span class="nav__theme-icon" aria-hidden="true">🌙</span>
+    </button>
+  </nav>
+
+  <header class="projects-header">
+    <h1 class="projects-header__title">Selected Work</h1>
+    <p class="projects-header__subtitle">Six projects, three industries, one obsession: clarity.</p>
+  </header>
+
+  <section class="projects">
+    <div class="tag-marquee" aria-hidden="true">
+      <div class="tag-marquee__track">
+        <div class="tag-marquee__row">
+          <span class="tag-marquee__pill">Fintech</span>
+          <span class="tag-marquee__pill">Edtech</span>
+          <span class="tag-marquee__pill">Healthcare</span>
+          <span class="tag-marquee__pill">B2B</span>
+          <span class="tag-marquee__pill">A11y</span>
+          <span class="tag-marquee__pill">Design Systems</span>
+          <span class="tag-marquee__pill">Marketplace</span>
+          <span class="tag-marquee__pill">Data Viz</span>
+          <span class="tag-marquee__pill">Internal Tools</span>
+          <span class="tag-marquee__pill">UX Writing</span>
+        </div>
+        <div class="tag-marquee__row">
+          <span class="tag-marquee__pill">Fintech</span>
+          <span class="tag-marquee__pill">Edtech</span>
+          <span class="tag-marquee__pill">Healthcare</span>
+          <span class="tag-marquee__pill">B2B</span>
+          <span class="tag-marquee__pill">A11y</span>
+          <span class="tag-marquee__pill">Design Systems</span>
+          <span class="tag-marquee__pill">Marketplace</span>
+          <span class="tag-marquee__pill">Data Viz</span>
+          <span class="tag-marquee__pill">Internal Tools</span>
+          <span class="tag-marquee__pill">UX Writing</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="projects__grid">
+
+      <article class="projects__card reveal">
+        <div class="projects__media">
+        <img
+          class="projects__image"
+          src="https://placehold.co/640x360/4f46e5/ffffff?text=Razorpay+Checkout+2.0"
+          alt="Razorpay Checkout 2.0 project preview"
+          width="640"
+          height="360"
+        >
+        </div>
+        <div class="projects__body">
+          <h3 class="projects__title">Razorpay Checkout 2.0</h3>
+          <p class="projects__desc">Reducing payment drop-offs by 18%.</p>
+          <ul class="projects__tags">
+            <li class="projects__tag">Fintech</li>
+            <li class="projects__tag">Research</li>
+            <li class="projects__tag">Figma</li>
+          </ul>
+          <a href="#" class="projects__link">View Case Study →</a>
+        </div>
+      </article>
+
+      <article class="projects__card reveal">
+        <div class="projects__media">
+        <img
+          class="projects__image"
+          src="https://placehold.co/640x360/0ea5e9/ffffff?text=Byju%27s+Onboarding"
+          alt="Byju's Onboarding project preview"
+          width="640"
+          height="360"
+        >
+        </div>
+        <div class="projects__body">
+          <h3 class="projects__title">Byju's Onboarding</h3>
+          <p class="projects__desc">New-learner activation up 27%.</p>
+          <ul class="projects__tags">
+            <li class="projects__tag">Edtech</li>
+            <li class="projects__tag">UX Writing</li>
+            <li class="projects__tag">Prototyping</li>
+          </ul>
+          <a href="#" class="projects__link">View Case Study →</a>
+        </div>
+      </article>
+
+      <article class="projects__card reveal">
+        <div class="projects__media">
+        <img
+          class="projects__image"
+          src="https://placehold.co/640x360/10b981/ffffff?text=Practo+Doctor+Chat"
+          alt="Practo Doctor Chat project preview"
+          width="640"
+          height="360"
+        >
+        </div>
+        <div class="projects__body">
+          <h3 class="projects__title">Practo Doctor Chat</h3>
+          <p class="projects__desc">HIPAA-friendly chat MVP.</p>
+          <ul class="projects__tags">
+            <li class="projects__tag">Healthcare</li>
+            <li class="projects__tag">IA</li>
+            <li class="projects__tag">Wireframing</li>
+          </ul>
+          <a href="#" class="projects__link">View Case Study →</a>
+        </div>
+      </article>
+
+      <article class="projects__card reveal">
+        <div class="projects__media">
+        <img
+          class="projects__image"
+          src="https://placehold.co/640x360/f59e0b/ffffff?text=Zomato+Restaurant+Hub"
+          alt="Zomato Restaurant Hub project preview"
+          width="640"
+          height="360"
+        >
+        </div>
+        <div class="projects__body">
+          <h3 class="projects__title">Zomato Restaurant Hub</h3>
+          <p class="projects__desc">Self-serve menu manager.</p>
+          <ul class="projects__tags">
+            <li class="projects__tag">Marketplace</li>
+            <li class="projects__tag">Design System</li>
+          </ul>
+          <a href="#" class="projects__link">View Case Study →</a>
+        </div>
+      </article>
+
+      <article class="projects__card reveal">
+        <div class="projects__media">
+        <img
+          class="projects__image"
+          src="https://placehold.co/640x360/ef4444/ffffff?text=Open+Banking+Dashboard"
+          alt="Open Banking Dashboard project preview"
+          width="640"
+          height="360"
+        >
+        </div>
+        <div class="projects__body">
+          <h3 class="projects__title">Open Banking Dashboard</h3>
+          <p class="projects__desc">B2B analytics, dark mode first.</p>
+          <ul class="projects__tags">
+            <li class="projects__tag">B2B</li>
+            <li class="projects__tag">Data Viz</li>
+          </ul>
+          <a href="#" class="projects__link">View Case Study →</a>
+        </div>
+      </article>
+
+      <article class="projects__card reveal">
+        <div class="projects__media">
+        <img
+          class="projects__image"
+          src="https://placehold.co/640x360/8b5cf6/ffffff?text=Accessibility+Audit+Toolkit"
+          alt="Accessibility Audit Toolkit project preview"
+          width="640"
+          height="360"
+        >
+        </div>
+        <div class="projects__body">
+          <h3 class="projects__title">Accessibility Audit Toolkit</h3>
+          <p class="projects__desc">Internal tool, 4.2★.</p>
+          <ul class="projects__tags">
+            <li class="projects__tag">A11y</li>
+            <li class="projects__tag">Internal Tools</li>
+          </ul>
+          <a href="#" class="projects__link">View Case Study →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__accent" aria-hidden="true"></div>
+    <div class="footer__main">
+      <div class="footer__column">
+        <p class="footer__brand">Aanya Sharma</p>
+        <p class="footer__tagline">Designing calm products for noisy industries.</p>
+      </div>
+      <div class="footer__column">
+        <h2 class="footer__heading">Quick links</h2>
+        <ul class="footer__links">
+          <li><a href="index.html" class="footer__link">Home</a></li>
+          <li><a href="about.html" class="footer__link">About</a></li>
+          <li><a href="projects.html" class="footer__link">Projects</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__column">
+        <h2 class="footer__heading">Social</h2>
+        <ul class="footer__social">
+          <li><a href="https://linkedin.com" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span aria-hidden="true">💼</span></a></li>
+          <li><a href="https://dribbble.com" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="Dribbble"><span aria-hidden="true">🎨</span></a></li>
+          <li><a href="https://twitter.com" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><span aria-hidden="true">🐦</span></a></li>
+          <li><a href="mailto:hello@aanyasharma.com" class="icon-btn" aria-label="Email"><span aria-hidden="true">✉️</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__strip">© 2026 Aanya Sharma — Built with curiosity <span class="footer__heart" aria-hidden="true">♥</span> and Cursor.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

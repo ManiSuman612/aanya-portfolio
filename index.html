@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aanya Sharma | UX Designer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var k = "aanya-theme";
+      var s = localStorage.getItem(k);
+      var d = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", s || (d ? "dark" : "light"));
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Sticky bar: stays at the top while the user scrolls the page -->
+  <nav class="nav">
+    <!-- Brand / logo area on the left -->
+    <a href="index.html" class="nav__brand">Aanya Sharma</a>
+
+    <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+      <span class="nav__toggle-icon" aria-hidden="true">☰</span>
+    </button>
+
+    <!-- Main menu links on the right (dropdown panel on mobile) -->
+    <ul id="nav-menu" class="nav__links">
+      <li><a href="index.html" class="nav__link active">Home</a></li>
+      <li><a href="about.html" class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link">Projects</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+    </ul>
+    <button type="button" class="nav__theme-toggle" aria-label="Switch to dark mode">
+      <span class="nav__theme-icon" aria-hidden="true">🌙</span>
+    </button>
+  </nav>
+
+  <section class="hero">
+    <div class="hero__noise" aria-hidden="true"></div>
+    <p class="hero__eyebrow">PORTFOLIO 2026</p>
+    <h1 class="hero__title">I design products people actually enjoy using.</h1>
+    <p class="hero__subtitle">Senior UX Designer with 5 years of experience in fintech, edtech and healthcare.</p>
+    <a href="projects.html" class="hero__cta">See My Work →</a>
+    <div class="hero__scroll" aria-hidden="true"><span class="hero__scroll-dot"></span></div>
+  </section>
+
+  <section class="skills">
+    <h2 class="skills__heading">What I Do</h2>
+    <p class="skills__tagline">A toolkit shaped by 5 years of shipping real products.</p>
+
+    <div class="skills__grid">
+      <!-- User Research -->
+      <article class="skills__card reveal">
+        <span class="skills__icon" aria-hidden="true">🎨</span>
+        <h3 class="skills__name">User Research</h3>
+        <p class="skills__desc">Interviews, surveys and usability tests that uncover real user needs.</p>
+      </article>
+
+      <!-- UI Design -->
+      <article class="skills__card reveal">
+        <span class="skills__icon" aria-hidden="true">🖌️</span>
+        <h3 class="skills__name">UI Design</h3>
+        <p class="skills__desc">Pixel-perfect interfaces built in Figma with reusable design systems.</p>
+      </article>
+
+      <!-- Information Architecture -->
+      <article class="skills__card reveal">
+        <span class="skills__icon" aria-hidden="true">🧭</span>
+        <h3 class="skills__name">Information Architecture</h3>
+        <p class="skills__desc">Clear sitemaps and flows that make complex products feel simple.</p>
+      </article>
+
+      <!-- Prototyping -->
+      <article class="skills__card reveal">
+        <span class="skills__icon" aria-hidden="true">📐</span>
+        <h3 class="skills__name">Prototyping</h3>
+        <p class="skills__desc">High-fidelity, clickable prototypes that validate ideas before a single line of code.</p>
+      </article>
+
+      <!-- Accessibility -->
+      <article class="skills__card reveal">
+        <span class="skills__icon" aria-hidden="true">♿</span>
+        <h3 class="skills__name">Accessibility</h3>
+        <p class="skills__desc">WCAG-compliant designs that work for everyone, on every device.</p>
+      </article>
+
+      <!-- Design Systems -->
+      <article class="skills__card reveal">
+        <span class="skills__icon" aria-hidden="true">📊</span>
+        <h3 class="skills__name">Design Systems</h3>
+        <p class="skills__desc">Scalable component libraries that keep teams shipping fast and consistently.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__accent" aria-hidden="true"></div>
+    <div class="footer__main">
+      <div class="footer__column">
+        <p class="footer__brand">Aanya Sharma</p>
+        <p class="footer__tagline">Designing calm products for noisy industries.</p>
+      </div>
+      <div class="footer__column">
+        <h2 class="footer__heading">Quick links</h2>
+        <ul class="footer__links">
+          <li><a href="index.html" class="footer__link">Home</a></li>
+          <li><a href="about.html" class="footer__link">About</a></li>
+          <li><a href="projects.html" class="footer__link">Projects</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__column">
+        <h2 class="footer__heading">Social</h2>
+        <ul class="footer__social">
+          <li><a href="https://linkedin.com" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span aria-hidden="true">💼</span></a></li>
+          <li><a href="https://dribbble.com" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="Dribbble"><span aria-hidden="true">🎨</span></a></li>
+          <li><a href="https://twitter.com" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><span aria-hidden="true">🐦</span></a></li>
+          <li><a href="mailto:hello@aanyasharma.com" class="icon-btn" aria-label="Email"><span aria-hidden="true">✉️</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__strip">© 2026 Aanya Sharma — Built with curiosity <span class="footer__heart" aria-hidden="true">♥</span> and Cursor.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

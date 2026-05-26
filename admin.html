@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Inbox | Aanya Sharma</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    (function () {
+      var k = "aanya-theme";
+      var s = localStorage.getItem(k);
+      var d = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", s || (d ? "dark" : "light"));
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Sticky bar: stays at the top while the user scrolls the page -->
+  <nav class="nav">
+    <!-- Brand / logo area on the left -->
+    <a href="index.html" class="nav__brand">Aanya Sharma</a>
+
+    <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+      <span class="nav__toggle-icon" aria-hidden="true">☰</span>
+    </button>
+
+    <!-- Main menu links on the right (dropdown panel on mobile) -->
+    <ul id="nav-menu" class="nav__links">
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="about.html" class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link">Projects</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+      <li><a href="admin.html" class="nav__link active">Admin</a></li>
+    </ul>
+    <button type="button" class="nav__theme-toggle" aria-label="Switch to dark mode">
+      <span class="nav__theme-icon" aria-hidden="true">🌙</span>
+    </button>
+  </nav>
+
+  <main class="admin">
+    <header class="admin-header">
+      <h1 class="admin-header__title">Inbox</h1>
+      <p class="admin-header__subtitle">All contact-form messages, newest first.</p>
+    </header>
+
+    <div class="admin-toolbar">
+      <p id="admin-count" class="admin-toolbar__count">📬 0 messages</p>
+      <label class="admin-toolbar__toggle">
+        <input type="checkbox" id="admin-unread-only" class="admin-toolbar__checkbox">
+        <span class="admin-toolbar__toggle-ui" aria-hidden="true"></span>
+        <span class="admin-toolbar__label">Unread only</span>
+      </label>
+    </div>
+
+    <div id="admin-inbox" class="admin-inbox" aria-live="polite"></div>
+  </main>
+
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
